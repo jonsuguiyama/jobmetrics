@@ -4,6 +4,8 @@
 [![codecov](https://codecov.io/gh/jonsuguiyama/jobmetrics/graph/badge.svg)](https://codecov.io/gh/jonsuguiyama/jobmetrics)
 [![Version](https://img.shields.io/github/package-json/v/jonsuguiyama/jobmetrics?filename=web%2Fpackage.json)](https://github.com/jonsuguiyama/jobmetrics/blob/main/web/package.json)
 [![License](https://img.shields.io/github/license/jonsuguiyama/jobmetrics)](https://github.com/jonsuguiyama/jobmetrics/blob/main/LICENSE)
+[![OAuth: GitHub](https://img.shields.io/badge/OAuth-GitHub-181717?logo=github&logoColor=white)](https://github.com/settings/connections/applications)
+[![GitHub API](https://img.shields.io/badge/API-GitHub%20Issues-181717?logo=github&logoColor=white)](https://docs.github.com/en/rest)
 
 Upload your resume, search real developer job postings from Brazilian tech
 communities, and get a live-updating match score for each one, powered by an
