@@ -1,5 +1,7 @@
 # jobmetrics
 
+> **Discontinued.** This project is no longer hosted or maintained. The live demo and its worker were taken down on 2026-12-04. The code stays here as a reference for the RabbitMQ producer/consumer design.
+
 [![CI](https://github.com/jonsuguiyama/jobmetrics/actions/workflows/ci.yml/badge.svg)](https://github.com/jonsuguiyama/jobmetrics/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/jonsuguiyama/jobmetrics/graph/badge.svg)](https://codecov.io/gh/jonsuguiyama/jobmetrics)
 [![Version](https://img.shields.io/github/package-json/v/jonsuguiyama/jobmetrics?filename=web%2Fpackage.json)](https://github.com/jonsuguiyama/jobmetrics/blob/main/web/package.json)
